@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "trialloot",
+  "version": "${version}",
+  "name": "TrialLoot",
+  "description": "Switch Trial Spawner rewards between vanilla loot and trial keys.",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["dev.wcable1.trialloot.TrialLoot"],
+    "client": ["dev.wcable1.trialloot.TrialLootClient"]
+  },
+  "icon": "pack.png",
+  "mixins": ["trialloot.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

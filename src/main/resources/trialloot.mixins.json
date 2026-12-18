@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "dev.wcable1.trialloot.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": ["TrialSpawnerMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
